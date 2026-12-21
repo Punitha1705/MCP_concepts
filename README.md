@@ -73,6 +73,3 @@ python inventory_mcp.py
 Inventory details are stored in `inventory_data.json`. The file is created automatically when the server runs for the first time.
 
 
-
-- GitHub: [Punitha1705](https://github.com/Punitha1705)
-- Project Repository: [MCP_concepts](https://github.com/Punitha1705/MCP_concepts)
